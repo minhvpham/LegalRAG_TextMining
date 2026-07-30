@@ -1,0 +1,39 @@
+experiment:
+  name: e5_vector_lambdamart_reranker
+
+chunking:
+  type: fixed_current_method
+
+embedding:
+  provider: sentence_transformers
+  model: intfloat/multilingual-e5-base
+
+index:
+  type: vector_store
+  framework: llama_index
+  path: ../data/indexes/vector_e5
+
+retrieval:
+  type: similarity
+  similarity_metric: cosine
+  top_k: 5
+
+evaluation:
+  test_path: ../data/reranker_test_20.json
+  result_dir: ../result
+  k_min: 1
+  k_max: 15
+
+reranker:
+  enabled: true
+  type: cross_encoder
+  model_path: ../data/models/bge_reranker_trained
+  chunks_path: ../data/alqac25_law_chunks.json
+  candidate_top_k: 50
+  batch_size: 8
+
+answering:
+  provider: openai
+  model: gpt-4o-mini
+  temperature: 0
+  max_context_chunks: 5

@@ -1,0 +1,2088 @@
+[
+  {
+    "question_id": "train_alqac25_5",
+    "question_type": "Đúng/Sai",
+    "text": "\"Trọng tại thương mại\" là phương thức giải quyết tranh chấp do các bên thỏa thuận và được tiến hành theo quy định của Luật Trọng tài Thương mại.",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "3"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_10",
+    "question_type": "Đúng/Sai",
+    "text": "Việc sinh con bằng kỹ thuật hỗ trợ sinh sản là hành vi trong đó con người sử dụng phương pháp nhân tạo thụ tinh hoặc thụ tinh trong ống nghiệm để sinh con.",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "3"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_15",
+    "question_type": "Đúng/Sai",
+    "text": "Người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi bị đưa vào cơ sở cai nghiện bắt buộc khi không đăng ký, không thực hiện hoặc tự ý chấm dứt cai nghiện ma túy tự nguyện, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Phòng, chống ma túy",
+        "article_id": "33"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_20",
+    "question_type": "Đúng/Sai",
+    "text": "Trọng tài viên là người được các bên lựa chọn hoặc được Trung tâm trọng tài hoặc Tòa án chỉ định để giải quyết tranh chấp theo quy định của Luật Tố tụng hành chính, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "3"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_25",
+    "question_type": "Đúng/Sai",
+    "text": "Phát triển giáo dục không phải là quốc sách hàng đầu, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Giáo dục",
+        "article_id": "4"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_30",
+    "question_type": "Đúng/Sai",
+    "text": "Bắt buộc phải thu hồi sổ hộ khẩu khi sổ này hết giá trị sử dụng kể từ ngày 01/01/2023, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Cư trú",
+        "article_id": "38"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_35",
+    "question_type": "Đúng/Sai",
+    "text": "Chương trình giáo dục cần phải thể hiện mục tiêu giáo dục và yêu cầu người học phải đạt về phẩm chất và năng lực tương ứng, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Giáo dục",
+        "article_id": "8"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_40",
+    "question_type": "Đúng/Sai",
+    "text": "Cơ quan nhà nước có thẩm quyền theo dõi, kiểm tra, và giám sát các hoạt động nghiên cứu, sản xuất chất ma túy (không bao gồm trồng cây có chứa chất ma túy), đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Phòng, chống ma túy",
+        "article_id": "13"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_45",
+    "question_type": "Đúng/Sai",
+    "text": "Công chức thuộc Tòa án nhân dân có trình độ đại học và đã qua thực tế công tác theo ngành đã học từ 5 năm trở lên đủ tiêu chuẩn làm Trọng tài viên, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "20"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_50",
+    "question_type": "Đúng/Sai",
+    "text": "Hướng nghiệp trong giáo dục không nhất thiết phải giúp học sinh có kiến thức về nghề nghiệp và khả năng lựa chọn nghề nghiệp trên cơ sở kết hợp nguyện vọng, sở trường của cá nhân với nhu cầu sử dụng lao động của xã hội, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Giáo dục",
+        "article_id": "9"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_55",
+    "question_type": "Trắc nghiệm",
+    "text": "Hoạt động của trường quay bao gồm các hoạt động nào sau đây?",
+    "choices": {
+      "A": "Tổ chức quản lý, điều hành hoặc hợp tác liên doanh, liên kết sản xuất phim.",
+      "B": "Cung cấp dịch vụ sản xuất phim và dịch vụ khác theo quy định của pháp luật.",
+      "C": "Cả A và B đều đúng",
+      "D": "Cả A và B đều sai"
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Điện ảnh",
+        "article_id": "12"
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_60",
+    "question_type": "Trắc nghiệm",
+    "text": "Hồ sơ đăng ký thường trú của công dân có chỗ ở hợp pháp thuộc quyền sở hữu của mình bao gồm những gì?",
+    "choices": {
+      "A": "Tờ khai thay đổi thông tin cư trú; giấy tờ, tài liệu chứng minh đủ diện tích nhà ở để đăng ký thường trú theo quy định.",
+      "B": "Tờ khai thay đổi thông tin cư trú; hợp đồng cho thuê, cho mượn, cho ở nhờ hoặc văn bản về việc cho mượn, cho ở nhờ chỗ ở hợp pháp đã được công chứng hoặc chứng thực theo quy định của pháp luật.",
+      "C": "Tờ khai thay đổi thông tin cư trú; giấy tờ, tài liệu chứng minh việc sở hữu chỗ ở hợp pháp.",
+      "D": "Tờ khai thay đổi thông tin cư trú; giấy tờ, tài liệu chứng minh quan hệ nhân thân với thành viên hộ gia đình."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Cư trú",
+        "article_id": "21"
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_65",
+    "question_type": "Trắc nghiệm",
+    "text": "Đâu không phải là điều kiện cấp thẻ dướng dẫn viên du lịch?",
+    "choices": {
+      "A": "Có quốc tịch Việt Nam, thường trú tại Việt Nam.",
+      "B": "Có năng lực hành vi dân sự đầy đủ.",
+      "C": "Tốt nghiệp đại học trở lên chuyên ngành kế toán.",
+      "D": "Không mắc bệnh truyền nhiễm, không sử dụng chất ma túy."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Du lịch",
+        "article_id": "59"
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_70",
+    "question_type": "Trắc nghiệm",
+    "text": "Trong tố tụng trọng tài, các bên có thể thương lượng, hòa giải với nhau như thế nào?",
+    "choices": {
+      "A": "Các bên có quyền tự do thương lượng thỏa thuận với nhau về việc giải quyết tranh chấp nhưng không có quyền yêu cầu Hội đồng trọng tài hòa giải để các bên thỏa thuận với nhau về việc giải quyết tranh chấp.",
+      "B": "Các bên có quyền tự do thương lượng, thỏa thuận với nhau về việc giải quyết tranh chấp hoặc yêu cầu Hội đồng trọng tài hòa giải để các bên thỏa thuận với nhau về việc giải quyết tranh chấp.",
+      "C": "Các bên không có quyền tự do thương lượng, hòa giải với nhau mà phải yêu cầu Hội đồng trọng tài hòa giải để các bên có thể thỏa thuận với nhau về việc giải quyết tranh chấp",
+      "D": "Các bên không có quyền tự do thương lượng, hòa giải cũng như yêu cầu Hội đồng trọng tài hòa giải cho các bên thỏa thuận về việc giải quyết tranh chấp."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "9"
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "question_id": "train_alqac25_75",
+    "question_type": "Trắc nghiệm",
+    "text": "Trong trường hợp nào thỏa thuận trọng tài bị vô hiệu?",
+    "choices": {
+      "A": "Tranh chấp phát sinh trong các lĩnh vực không thuộc thẩm quyền của Trọng tài quy định tại Điều 2 của Luật này.\n",
+      "B": "Thỏa thuận trọng tài không vi phạm điều cấm của pháp luật.",
+      "C": "Hình thức của thoả thuận trọng tài phù hợp với quy định tại Điều 16 của Luật này.\n",
+      "D": "Người xác lập thoả thuận trọng tài là người có thẩm quyền theo quy định của pháp luật."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "18"
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "train_alqac25_80",
+    "question_type": "Trắc nghiệm",
+    "text": "Nguyên tắc hoạt động của Quỹ hỗ trợ phát triển du lịch không bao gồm điều nào dưới đây?",
+    "choices": {
+      "A": "Không vì mục đích lợi nhuận; bảo toàn vốn điều lệ và tự bù đắp chi phí quản lý.",
+      "B": "Thực hiện thu, chi, quyết toán, công khai tài chính, tài sản và công tác kế toán theo quy định của pháp luật.",
+      "C": "Chịu sự kiểm tra, thanh tra, kiểm toán của cơ quan quản lý nhà nước về tài chính và kiểm toán nhà nước về các hoạt động tài chính của Quỹ hỗ trợ phát triển du lịch.",
+      "D": "Số dư kinh phí năm trước của Quỹ hỗ trợ phát triển du lịch được tự ý sử dụng cho mục đích cá nhân."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Du lịch",
+        "article_id": "72"
+      }
+    ],
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_85",
+    "question_type": "Trắc nghiệm",
+    "text": "Hành vi nào sau đây bị cấm?",
+    "choices": {
+      "A": "Cưỡng ép ly hôn, lừa dối ly hôn, cản trở ly hôn.",
+      "B": "Yêu sách của cải trong kết hôn.",
+      "C": "Thực hiện sinh con bằng kỹ thuật hỗ trợ sinh sản vì mục đích thương mại.",
+      "D": "Cả 3 đáp án A, B, C đều đúng"
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "5"
+      }
+    ],
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_90",
+    "question_type": "Trắc nghiệm",
+    "text": "Các biện pháp cai nghiện ma túy là những biện pháp nào sau đây?",
+    "choices": {
+      "A": "Cai nghiện ma túy tự nguyện",
+      "B": "Cai nghiện ma túy bắt buộc",
+      "C": "Cả A, B đều đúng",
+      "D": "Cả A, B đều sai"
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Phòng, chống ma túy",
+        "article_id": "28"
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_95",
+    "question_type": "Tự luận",
+    "text": "Sau khi sổ hộ khẩu hết hiệu lực (hết ngày 31/12/2022) thì chứng minh nơi thường trú bằng cách nào?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Cư trú",
+        "article_id": "37"
+      }
+    ],
+    "answer": "Công dân chỉ cần xuất trình thẻ CMND/CCCD, cơ quan có thẩm quyền sẽ tra cứu được các thông tin cư trú trong hệ thống cơ sở dữ liệu quốc gia."
+  },
+  {
+    "question_id": "train_alqac25_100",
+    "question_type": "Tự luận",
+    "text": "Cơ quan nào có trách nhiệm thống nhất quản lý nhà nước về điện ảnh?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Điện ảnh",
+        "article_id": "45"
+      }
+    ],
+    "answer": "Chính phủ"
+  },
+  {
+    "question_id": "train_alqac25_105",
+    "question_type": "Đúng/Sai",
+    "text": "Đoàn Thanh niên Cộng sản Hồ Chí Minh thực hiện các hoạt động đối ngoại thanh niên, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Thanh niên",
+        "article_id": "28"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_110",
+    "question_type": "Tự luận",
+    "text": "Cơ quan nào chủ trì hoạt động Tháng Thanh niên?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Thanh niên",
+        "article_id": "9"
+      }
+    ],
+    "answer": "Đoàn Thanh niên Cộng sản Hồ Chí Minh"
+  },
+  {
+    "question_id": "train_alqac25_115",
+    "question_type": "Tự luận",
+    "text": "Cơ quan nào thực hiện thống nhất quản lý nhà nước về thanh niên?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Thanh niên",
+        "article_id": "37"
+      }
+    ],
+    "answer": "Chính phủ"
+  },
+  {
+    "question_id": "train_alqac25_120",
+    "question_type": "Trắc nghiệm",
+    "text": "Trong trường hợp nào thì tổ chức, cá nhân sẽ bị thu hồi giấy phép phân loại phim?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Điện ảnh",
+        "article_id": "29"
+      }
+    ],
+    "choices": {
+      "A": "Trường hợp vì lý do quốc phòng, an ninh, thiên tai, dịch bệnh hoặc tình trạng khẩn cấp",
+      "B": "Thông tin trong hồ sơ đề nghị cấp Giấy phép phân loại phim là giả mạo",
+      "C": "Trường hợp vi phạm các hành vi bị nghiêm cấm trong hoạt động điện ảnh",
+      "D": "Tất cả A,B,C đều sai"
+    },
+    "answer": "B"
+  },
+  {
+    "question_id": "train_alqac25_125",
+    "question_type": "Đúng/Sai",
+    "text": "Viên chức đã có thời gian làm việc tại đơn vị sự nghiệp công lập từ đủ 05 năm trở lên thì được xét chuyển thành công chức không qua thi tuyển, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Viên chức",
+        "article_id": "58"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_130",
+    "question_type": "Đúng/Sai",
+    "text": "Khi Tòa án ra quyết định hủy bỏ \ntuyên bố một người là đã chết mà vợ \nhoặc chồng của người đó chưa kết hôn \nvới người khác thì quan hệ hôn nhân \nđược khôi phục kể từ thời điểm vợ hoặc \nchồng của người đó trở về, \nđúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "67"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_135",
+    "question_type": "Đúng/Sai",
+    "text": "Người được nhờ mang thai hộ có thể là người chưa từng sinh con lần nào, \nđúng hay sai  ?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "95"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_140",
+    "question_type": "Trắc nghiệm",
+    "text": "Đối tượng nào sau đây không có quyền yêu cầu Tòa án xác định cha, mẹ cho con chưa thành niên, con đã thành niên mất năng lực hành vi dân sự; xác định con cho cha, mẹ chưa thành niên hoặc mất năng lực hành vi dân sự",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "102"
+      }
+    ],
+    "choices": {
+      "A": "Cha, mẹ, con, người giám hộ",
+      "B": "Người thân thích",
+      "C": "Cơ quan quản lý nhà nước về gia đình; trẻ em",
+      "D": "Hội liên hiệp phụ nữ."
+    },
+    "answer": "B"
+  },
+  {
+    "question_id": "train_alqac25_145",
+    "question_type": "Trắc nghiệm",
+    "text": "Việc định đoạt tài sản chung phải có sự thỏa thuận bằng văn bản của vợ chồng trong những trường hợp sau đây?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "35"
+      }
+    ],
+    "choices": {
+      "A": "Bất động sản",
+      "B": "Động sản mà theo quy định của pháp luật phải đăng ký quyền sở hữu",
+      "C": "Tài sản đang là nguồn tạo ra thu nhập chủ yếu của gia đình",
+      "D": "Cả 3 đáp án trên đều đúng"
+    },
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_150",
+    "question_type": "Tự luận",
+    "text": "Người mẹ nhờ mang thai hộ được hưởng chế độ thai sản theo quy định của pháp luật về lao động và bảo hiểm xã hội trong bao lâu?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "98"
+      }
+    ],
+    "answer": "Từ thời điểm nhận \ncon cho đến khi con \nđủ 06 tháng tuổi"
+  },
+  {
+    "question_id": "train_alqac25_155",
+    "question_type": "Đúng/Sai",
+    "text": "Học viên hoàn thành chương trình đào tạo, đạt chuẩn đầu ra của một trình độ đào tạo theo quy định của khung trình độ quốc gia Việt Nam thì không được cấp bằng tương ứng với trình độ đào tạo, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Giáo dục",
+        "article_id": "45"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_160",
+    "question_type": "Đúng/Sai",
+    "text": "Nhà trường không bị đình chỉ hoạt động giáo dục trong trường hợp gian lận để thực hiện hoạt động giáo dục, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Giáo dục",
+        "article_id": "50"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_165",
+    "question_type": "Trắc nghiệm",
+    "text": "Nhà đầu tư thực hiện hoạt động đầu tư trong lĩnh vực giáo dục bao gồm những ai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Giáo dục",
+        "article_id": "54"
+      }
+    ],
+    "choices": {
+      "A": "Nhà đầu tư trong nước là cá nhân có quốc tịch Việt Nam, tổ chức được thành lập theo pháp luật Việt Nam",
+      "B": "Nhà đầu tư nước ngoài là cá nhân có quốc tịch nước ngoài, tổ chức thành lập theo pháp luật nước ngoài",
+      "C": "Cả A, B đều đúng",
+      "D": "Cả A, B đều sai"
+    },
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_170",
+    "question_type": "Đúng/Sai",
+    "text": "Người đã chấp hành xong quyết định áp dụng biện pháp xử lý hành chính đưa vào cơ sở cai nghiện bắt buộc chịu sự quản lý sau cai nghiện ma túy trong thời hạn 05 năm kể từ ngày chấp hành xong quyết định, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Phòng, chống ma túy",
+        "article_id": "40"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_175",
+    "question_type": "Trắc nghiệm",
+    "text": "Việc thực hiện nhiệm vụ, tổ chức bộ máy, nhân sự và tài chính của trường công lập được quy định như thế nào?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Giáo dục",
+        "article_id": "60"
+      }
+    ],
+    "choices": {
+      "A": "Cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông thực hiện quy chế dân chủ trong nhà trường; có trách nhiệm giải trình với xã hội, người học, cơ quan quản lý; bảo đảm việc tham gia của người học, gia đình và xã hội trong quản lý nhà trường. Việc quản lý trong cơ sở giáo dục mầm non và cơ sở giáo dục phổ thông công lập thực hiện theo quy định của Chính phủ",
+      "B": "Cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học thực hiện quyền tự chủ, trách nhiệm giải trình theo quy định của Luật Giáo dục nghề nghiệp, Luật Giáo dục đại học và quy định khác của pháp luật có liên quan",
+      "C": "Cả A, B đều đúng",
+      "D": "Cả A, B đều sai"
+    },
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_180",
+    "question_type": "Đúng/Sai",
+    "text": "Quyền sở hữu trí tuệ được xác định theo pháp luật của nước nơi đối tượng quyền sở hữu trí tuệ được yêu cầu bảo hộ, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "679"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_185",
+    "question_type": "Trắc nghiệm",
+    "text": "Điều nào sau đây KHÔNG phải là nghĩa vụ của người quản lý tài sản của người vắng mặt tại nơi cư trú?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "66"
+      }
+    ],
+    "choices": {
+      "A": "Giữ gìn, bảo quản tài sản của người vắng mặt như tài sản của chính mình",
+      "B": "Thực hiện nghĩa vụ cấp dưỡng, thanh toán nợ đến hạn, nghĩa vụ tài chính khác của người vắng mặt bằng tài sản của người đó theo quyết định của Tòa án",
+      "C": "Giữ gìn tài sản là hoa màu, sản phẩm khác có nguy cơ bị hư hỏng",
+      "D": "Giao lại tài sản cho người vắng mặt khi người này trở về và phải thông báo cho Tòa án biết; nếu có lỗi trong việc quản lý tài sản mà gây thiệt hại thì phải bồi thường"
+    },
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_190",
+    "question_type": "Trắc nghiệm",
+    "text": "Người đại diện theo pháp luật của pháp nhân KHÔNG bao gồm điều nào sau đây?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "137"
+      }
+    ],
+    "choices": {
+      "A": "Người được pháp nhân chỉ định theo điều lệ",
+      "B": "Người có thẩm quyền đại diện theo quy định của pháp luật",
+      "C": "Người do Tòa án chỉ định trong quá trình tố tụng tại Tòa án.",
+      "D": "Người giám hộ đối với người được giám hộ"
+    },
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_195",
+    "question_type": "Đúng/Sai",
+    "text": "Thời hiệu hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự nếu có sự kiện làm gián đoạn thì thời hiệu phải được cộng dồn từ đầu, sau khi sự kiện làm gián đoạn chấm dứt, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "153"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_200",
+    "question_type": "Đúng/Sai",
+    "text": "Chủ sở hữu luôn phải chịu rủi ro về tài sản thuộc sở hữu của mình, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "162"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_205",
+    "question_type": "Đúng/Sai",
+    "text": "Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền yêu cầu Tòa án, cơ quan nhà nước có thẩm quyền khác buộc người có hành vi xâm phạm quyền phải trả lại tài sản, chấm dứt hành vi cản trở trái pháp luật việc thực hiện quyền sở hữu, quyền khác đối với tài sản và yêu cầu bồi thường thiệt hại, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "164"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_210",
+    "question_type": "Đúng/Sai",
+    "text": "Khi thực hiện quyền sở hữu, quyền khác đối với tài sản thì chủ thể phải tôn trọng, bảo đảm trật tự, an toàn xã hội, không được lạm dụng quyền để gây mất trật tự, an toàn xã hội, làm thiệt hại đến lợi ích quốc gia, dân tộc, lợi ích công cộng, quyền, lợi ích hợp pháp của người khác, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "173"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_215",
+    "question_type": "Trắc nghiệm",
+    "text": "Điều nào sau đây KHÔNG phải là nghĩa vụ của người hưởng dụng?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "262"
+      }
+    ],
+    "choices": {
+      "A": "Tiếp nhận tài sản theo hiện trạng và thực hiện đăng ký nếu luật có quy định.",
+      "B": "Khai thác tài sản phù hợp với công dụng, mục đích sử dụng của tài sản.",
+      "C": "Khai thác, sử dụng, thu hoa lợi, lợi tức từ đối tượng của quyền hưởng dụng.",
+      "D": "Giữ gìn, bảo quản tài sản như tài sản của mình."
+    },
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_220",
+    "question_type": "Trắc nghiệm",
+    "text": "Điều nào sau đây KHÔNG đúng về quyền của bên nhận cầm cố?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "313"
+      }
+    ],
+    "choices": {
+      "A": "Sử dụng tài sản cầm cố để bảo đảm thực hiện nghĩa vụ khác",
+      "B": "Bảo quản, giữ gìn tài sản cầm cố; nếu làm mất, thất lạc hoặc hư hỏng tài sản cầm cố thì phải bồi thường thiệt hại cho bên cầm cố.",
+      "C": "Không được cho thuê, cho mượn, khai thác công dụng, hưởng hoa lợi, lợi tức từ tài sản cầm cố, trừ trường hợp có thỏa thuận khác.",
+      "D": "Trả lại tài sản cầm cố và giấy tờ liên quan, nếu có khi nghĩa vụ được bảo đảm bằng cầm cố chấm dứt hoặc được thay thế bằng biện pháp bảo đảm khác."
+    },
+    "answer": "A"
+  },
+  {
+    "question_id": "train_alqac25_225",
+    "question_type": "Trắc nghiệm",
+    "text": "Việc cầm giữ tài sản KHÔNG chấm dứt trong trường hợp sau đây?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "350"
+      }
+    ],
+    "choices": {
+      "A": "Bên cầm giữ không còn chiếm giữ tài sản trên thực tế",
+      "B": "Các bên thỏa thuận sử dụng biện pháp bảo đảm khác để thay thế cho cầm giữ",
+      "C": "Một phần nghĩa vụ đã được thực hiện xong",
+      "D": "Tài sản cầm giữ không còn"
+    },
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_230",
+    "question_type": "Trắc nghiệm",
+    "text": "Điều nào sau đây KHÔNG đúng về quyền của hành khách?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "527"
+      }
+    ],
+    "choices": {
+      "A": "Yêu cầu được chuyên chở đúng bằng phương tiện vận chuyển và giá trị theo cước phí vận chuyển với lộ trình đã thoả thuận.",
+      "B": "Được miễn cước phí vận chuyển đối với hành lý ký gửi và hành lý xách tay trong hạn mức theo thoả thuận trong mọi trường hợp",
+      "C": "Yêu cầu thanh toán chi phí phát sinh hoặc bồi thường thiệt hại, nếu bên vận chuyển có lỗi trong việc không chuyên chở đúng thời hạn, địa điểm đã thoả thuận.",
+      "D": "Yêu cầu tạm dừng hành trình trong thời hạn và theo thủ tục do pháp luật quy định."
+    },
+    "answer": "B"
+  },
+  {
+    "question_id": "train_alqac25_235",
+    "question_type": "Tự luận",
+    "text": "Thời hạn của quyền hưởng dụng tối đa là bao lâu nếu người hưởng dụng là cá nhân?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "260"
+      }
+    ],
+    "answer": "Hết cuộc đời của người hưởng dụng đầu tiên"
+  },
+  {
+    "question_id": "train_alqac25_240",
+    "question_type": "Đúng/Sai",
+    "text": "Hội đồng Thẩm phán Tòa án nhân dân tối cao có thể thảo luận và biểu quyết theo đa số về việc nhất trí hoặc không nhất trí với kiến nghị, đề nghị xem xét lại quyết định của Hội đồng Thẩm phán Tòa án nhân dân tối cao, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "291"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_245",
+    "question_type": "Đúng/Sai",
+    "text": "Thẩm phán không có trách nhiệm là chủ tọa hoặc tham gia Hội đồng xét xử vụ án hành chính đúng hay sai",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "38"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_250",
+    "question_type": "Trắc nghiệm",
+    "text": "Tại phiên tòa, quyền quyết định việc thay đổi thẩm phán, hội thẩm nhân dân, thư kí tòa án là của ai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "37"
+      }
+    ],
+    "choices": {
+      "A": "Do đại diện viện kiểm sát",
+      "B": "Do chánh án tòa án nhân dân",
+      "C": "Không thể thay đổi tại phiên tòa",
+      "D": "Do hội đồng xét xử, chánh án tòa án nhân dân chỉ được thay đổi trước phiên tòa"
+    },
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_255",
+    "question_type": "Trắc nghiệm",
+    "text": "Đương sự không được yêu cầu thay đổi người tiến hành tố tụng, người tham gia tố tụng trong trường hợp nào?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "55"
+      }
+    ],
+    "choices": {
+      "A": "\nKhi người tiến hành, tham gia tố tụng không đủ năng lực",
+      "B": "Khi người tiến hành tố tụng, người tham gia tố tụng không tiếp tục tham gia trong trường hợp đóng góp của họ không cần thiết nữa",
+      "C": "Khi đương sự thực hiện các hành vi cản trở hoạt động tố tụng của người khác",
+      "D": "Khi đương sự không có lí do chính đáng để yêu cầu thay đổi người tiến hành tố tụng, người tham gia tố tụng"
+    },
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_260",
+    "question_type": "Trắc nghiệm",
+    "text": "Ai ghi biên bản về diễn biến phiên họp kiểm tra việc giao nộp, tiếp cận, công khai chứng cứ và đối thoại?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "138"
+      }
+    ],
+    "choices": {
+      "A": "Thẩm phán",
+      "B": "Luật sư",
+      "C": "Thư ký phiên họp",
+      "D": "Đương sự"
+    },
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_265",
+    "question_type": "Đúng/Sai",
+    "text": "Nhà báo cần sự đồng ý của Hội đồng xét xử để ghi âm lời nói và ghi hình ảnh của đương sự, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "153"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_270",
+    "question_type": "Tự luận",
+    "text": "Nguyên tắc đối thoại trong vụ án hành chính được quy định như thế nào cho đúng với quy định của pháp luật?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "134"
+      }
+    ],
+    "answer": "Trong vụ án hành chính thì không có hòa giải mà tổ chức đối thoại để các đương sự thống nhất với nhau về việc giải quyết vụ án. Nguyên tắc đối thoại là bắt buộc. Trường hợp đối thoại thành thì Thẩm phán ra quyết định công nhận kết quả đối thoại thành, đình chỉ việc giải quyết vụ án. Quyết định này có hiệu lực thi hành ngay và không bị kháng cáo, kháng nghị theo thủ tục phúc thẩm."
+  },
+  {
+    "question_id": "train_alqac25_275",
+    "question_type": "Trắc nghiệm",
+    "text": "Mục đích của phần nội dung trong bản án từ Tòa án là gì?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "194"
+      }
+    ],
+    "choices": {
+      "A": "Tóm tắt lập luận của cả hai bên.",
+      "B": "Để giải thích lí do đằng sau quyết định.",
+      "C": "Liệt kê những đều luật bị bị đơn vi phạm",
+      "D": "Diễn tả tâm trạng bị cáo."
+    },
+    "answer": "B"
+  },
+  {
+    "question_id": "train_alqac25_280",
+    "question_type": "Trắc nghiệm",
+    "text": "Văn bản ủy quyền cho người đại diện theo ủy quyền kháng cáo bản án, quyết định tạm đình chỉ, đình chỉ giải quyết vụ án của Tòa án cấp sơ thẩm cần phải được thực hiện như thế nào?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "205"
+      }
+    ],
+    "choices": {
+      "A": "Lập thành văn bản có công chứng, chứng thực hợp pháp",
+      "B": "\nLập thành văn bản không cần công chứng, chứng thực hợp pháp",
+      "C": "Chỉ cần lập văn bản, không cần công chứng, chứng thực hợp pháp",
+      "D": "cả A, B, C đều sai"
+    },
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_285",
+    "question_type": "Tự luận",
+    "text": "Trong quá trình giải quyết vụ án theo thủ tục rút gọn, Tòa án ra quyết định chuyển vụ án sang giải quyết theo thủ tục thông thường nếu thuộc trường hợp nào?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "236"
+      }
+    ],
+    "answer": "Phát sinh các tình tiết mới mà các đương sự không thống nhất và cần phải xác minh, thu thập thêm tài liệu, chứng cứ hoặc cần phải tiến hành giám định; cần phải định giá tài sản nếu các đương sự không thống nhất về giá; cần phải áp dụng biện pháp khẩn cấp tạm thời; phát sinh người có quyền lợi, nghĩa vụ liên quan; phát sinh yêu cầu độc lập; phát sinh đương sự cư trú ở nước ngoài mà cần phải thực hiện ủy thác tư pháp, trừ trường hợp quy định tại điểm c khoản 1 Điều này."
+  },
+  {
+    "question_id": "train_alqac25_290",
+    "question_type": "Đúng/Sai",
+    "text": "Trường hợp người kháng cáo rút một phần kháng cáo hoặc Viện kiểm sát rút một phần kháng nghị thì Hội đồng xét xử phúc thẩm nhận định về việc người kháng cáo rút một phần kháng cáo, Viện kiểm sát rút một phần kháng nghị và quyết định đình chỉ xét xử phần kháng cáo, kháng nghị đó trong bản án phúc thẩm, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "229"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_295",
+    "question_type": "Đúng/Sai",
+    "text": "Chủ tọa phiên tòa không cần hỏi người khởi kiện có rút đơn kiện hay không, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "233"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_300",
+    "question_type": "Đúng/Sai",
+    "text": "Hội đồng xét xử phúc thẩm có thẩm quền bác kháng cáo, kháng nghị và giữ nguyên quyết định của bản án sơ thẩm, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "241"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_305",
+    "question_type": "Đúng/Sai",
+    "text": "Người tố cáo không được yêu cầu giữ bí mật tên họ, địa chỉ, bút tích, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "338"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_310",
+    "question_type": "Đúng/Sai",
+    "text": "Luật Tiếp cận thông tin quy định về việc thực hiện quyền tiếp cận thông tin của cơ quan nhà nước, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "1"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_315",
+    "question_type": "Đúng/Sai",
+    "text": "Cung cấp thông tin bao gồm việc cơ quan nhà nước công khai thông tin và cung cấp thông tin theo yêu cầu của cơ quan nhà nước, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "2"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_320",
+    "question_type": "Trắc nghiệm",
+    "text": "Thông tin do cơ quan nhà nước tạo ra được định nghĩa như thế nào theo Luật Tiếp cận thông tin?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "2"
+      }
+    ],
+    "choices": {
+      "A": "Thông tin từ các cơ quan quản lý nhà nước.",
+      "B": "Thông tin được cung cấp bởi cơ quan nhà nước.",
+      "C": "Thông tin do cơ quan nhà nước tạo ra trong quá trình thực hiện chức năng, nhiệm vụ, quyền hạn theo quy định pháp luật.",
+      "D": "Thông tin do các tổ chức nhà nước cung cấp."
+    },
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_325",
+    "question_type": "Đúng/Sai",
+    "text": "Một phần thông tin được cung cấp phải chính xác, đầy đủ.để bảo đảm quyền tiếp cận thông tin, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "3"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_330",
+    "question_type": "Đúng/Sai",
+    "text": "Người dưới 18 tuổi yêu cầu cung cấp thông tin không cần phải thông qua người đại diện theo pháp luật, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "4"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_335",
+    "question_type": "Trắc nghiệm",
+    "text": "Theo Luật Tiếp cận thông tin, ai thực hiện yêu cầu cung cấp thông tin cho người mất năng lực hành vi dân sự?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "4"
+      }
+    ],
+    "choices": {
+      "A": "Người đại diện theo pháp luật",
+      "B": "Người giám hộ",
+      "C": "Cả A và B",
+      "D": "Không có lựa chọn đúng"
+    },
+    "answer": "A"
+  },
+  {
+    "question_id": "train_alqac25_340",
+    "question_type": "Đúng/Sai",
+    "text": "Các thông tin về cuộc họp nội bộ của cơ quan nhà nước tuyệt đối không được tiếp cận trừ một vài trường hợp?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "6"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_345",
+    "question_type": "Đúng/Sai",
+    "text": "Người đứng đầu cơ quan nhà nước có quyền quyết định cung cấp thông tin liên quan đến bí mật kinh doanh, đời sống riêng tư, bí mật cá nhân, bí mật gia đình trong trường hợp cần thiết vì lợi ích công cộng, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "7"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_350",
+    "question_type": "Đúng/Sai",
+    "text": "Thông tin liên quan đến bí mật đời sống riêng tư có thể được cung cấp trong trường hợp cần thiết vì lợi ích công cộng, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "7"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_355",
+    "question_type": "Trắc nghiệm",
+    "text": "Những lĩnh vực nào được xem là bí mật nhà nước?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "6"
+      }
+    ],
+    "choices": {
+      "A": "Khoa học và công nghệ",
+      "B": "Đối ngoại và quốc phòng",
+      "C": "An ninh quốc gia và kinh tế",
+      "D": "Tất cả các lĩnh vực trên"
+    },
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_360",
+    "question_type": "Trắc nghiệm",
+    "text": "Khi tiếp cận thông tin, công dân cần tuân thủ những quy định nào?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "6"
+      }
+    ],
+    "choices": {
+      "A": "Không cần tuân thủ quy định nào",
+      "B": "Quy định của cơ quan chức năng",
+      "C": "Quy định của đơn vị nơi công dân làm việc",
+      "D": "Quy định của Luật Tiếp cận thông tin"
+    },
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_365",
+    "question_type": "Trắc nghiệm",
+    "text": "Ai có quyền quyết định cung cấp thông tin liên quan đến bí mật gia đình trong trường hợp cần thiết vì lợi ích công cộng?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "7"
+      }
+    ],
+    "choices": {
+      "A": "Các thành viên gia đình.",
+      "B": "Người đứng đầu cơ quan nhà nước.",
+      "C": "Người sở hữu bí mật gia đình.",
+      "D": "Cộng đồng."
+    },
+    "answer": "B"
+  },
+  {
+    "question_id": "train_alqac25_370",
+    "question_type": "Trắc nghiệm",
+    "text": "Ai đồng ý cho tiếp cận thông tin liên quan đến bí mật gia đình?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "7"
+      }
+    ],
+    "choices": {
+      "A": "Các thành viên gia đình.",
+      "B": "Cộng đồng.",
+      "C": "Người đứng đầu cơ quan nhà nước.",
+      "D": "Chủ sở hữu bí mật gia đình."
+    },
+    "answer": "A"
+  },
+  {
+    "question_id": "train_alqac25_375",
+    "question_type": "Đúng/Sai",
+    "text": "Công đoàn Việt Nam là tổ chức chính trị - xã hội có quyền tham gia  kiểm tra, thanh tra, giám sát hoạt động của người lao động cũng như cơ quan nhà nước và các tổ chức, đơn vị khác, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Hiến pháp",
+        "article_id": "10"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_380",
+    "question_type": "Trắc nghiệm",
+    "text": "Theo hiến pháp, cấp độ giáo dục tối thiếu mà mỗi công dân thụ hưởng mà nhà nước phải bảo đảm là gì?",
+    "relevant_articles": [
+      {
+        "law_id": "Hiến pháp",
+        "article_id": "61"
+      }
+    ],
+    "choices": {
+      "A": "giáo dục mầm non.",
+      "B": "giáo dục tiểu học.",
+      "C": "giáo dục trung học.",
+      "D": "giáo dục đại học."
+    },
+    "answer": "B"
+  },
+  {
+    "question_id": "train_alqac25_385",
+    "question_type": "Tự luận",
+    "text": "Quyền hạn của viện kiểm sát nhân dân bao gồm những quyền nào?",
+    "relevant_articles": [
+      {
+        "law_id": "Hiến pháp",
+        "article_id": "107"
+      }
+    ],
+    "answer": "Quyền công tố và kiểm sát hoạt động tư pháp."
+  },
+  {
+    "question_id": "train_alqac25_390",
+    "question_type": "Đúng/Sai",
+    "text": "Một trong những tiêu chí xây dựng nền kinh tế của nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được là độc lập và tự chủ.",
+    "relevant_articles": [
+      {
+        "law_id": "Hiến pháp",
+        "article_id": "50"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_395",
+    "question_type": "Trắc nghiệm",
+    "text": "Cán bộ nào sau đây không nằm trong cơ cấu của chính phủ ?",
+    "relevant_articles": [
+      {
+        "law_id": "Hiến pháp",
+        "article_id": "95"
+      }
+    ],
+    "choices": {
+      "A": "Chủ tịch quốc hội.",
+      "B": "Thủ tướng chính phủ.",
+      "C": "Phó thủ tướng.",
+      "D": "Bộ trưởng các bộ."
+    },
+    "answer": "A"
+  },
+  {
+    "question_id": "train_alqac25_400",
+    "question_type": "Tự luận",
+    "text": "Ai là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại?",
+    "relevant_articles": [
+      {
+        "law_id": "Hiến pháp",
+        "article_id": "86"
+      }
+    ],
+    "answer": "chủ tịch nước"
+  },
+  {
+    "question_id": "train_alqac25_405",
+    "question_type": "Đúng/Sai",
+    "text": "Hoạt động khai thác nguồn lợi từ biển và hải đảo, hoạt động kinh tế - xã hội khác phải phù hợp với quy hoạch và đáp ứng yêu cầu về bảo vệ môi trường, phát triển bền vững. Đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Bảo vệ môi trường",
+        "article_id": "11"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_410",
+    "question_type": "Đúng/Sai",
+    "text": "Thành phố Hải Phòng có 1 khu vực đất có nguy cơ ô nhiễm. Theo quy định của pháp luật, khu vực này phải được theo dõi và giám sát. Đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Bảo vệ môi trường",
+        "article_id": "17"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_415",
+    "question_type": "Đúng/Sai",
+    "text": "Các ý kiến bởi Bộ tài nguyên và môi trường về nội dung đánh giá môi trường chiến lược đối với chiến lược, quy hoạch được đưa ra bằng văn bản. Đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Bảo vệ môi trường",
+        "article_id": "26"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_420",
+    "question_type": "Đúng/Sai",
+    "text": "Ông X là chủ dự án đầu tư của 1 dự án tại khu dân cư Y, huyện Z, tỉnh A. Ông X không cần phải thực hiện tham vấn cộng đồng dân cư, cá nhân chịu tác động trực tiếp bởi dự án của ông vì đấy không phải chuyên môn của ông. Đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Bảo vệ môi trường",
+        "article_id": "33"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_425",
+    "question_type": "Trắc nghiệm",
+    "text": "Điều nào dưới đây nằm trong các nội dung chính của báo cáo công tác bảo vệ môi trường định kỳ ?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Bảo vệ môi trường",
+        "article_id": "119"
+      }
+    ],
+    "choices": {
+      "A": "Công tác quản lý các loài rắn, quản lý động vật nguy hiểm.",
+      "B": "Kết quả hoạt động của các công trình, biện pháp bảo vệ môi trường đối với chất thải.",
+      "C": "Các kết quả, hoạt động, biện pháp thăm dò thị trường khác.",
+      "D": "Báo cáo công tác bảo vệ môi trường học đường văn minh, thanh lịch được gửi bằng bản giấy hoặc bản điện tử theo quy định của pháp luật."
+    },
+    "answer": "B"
+  },
+  {
+    "question_id": "train_alqac25_430",
+    "question_type": "Trắc nghiệm",
+    "text": "Điều nào dưới đây là thiệt hại do ô nhiễm, suy thoái môi trường?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Bảo vệ môi trường",
+        "article_id": "130"
+      }
+    ],
+    "choices": {
+      "A": "Suy giảm chức năng, tính hữu ích của môi trường.",
+      "B": "Suy giảm lưu thông tiền tệ do suy thoái kinh tế gây ra.",
+      "C": "Giá nhà đất tăng cao phi mã.",
+      "D": "già hóa dân số."
+    },
+    "answer": "A"
+  },
+  {
+    "question_id": "train_alqac25_435",
+    "question_type": "Trắc nghiệm",
+    "text": "Nội dung tranh chấp về môi trường không bao gồm điều nào dưới đây?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Bảo vệ môi trường",
+        "article_id": "162"
+      }
+    ],
+    "choices": {
+      "A": "Tranh chấp về quyền, trách nhiệm bảo vệ môi trường trong khai thác, sử dụng thành phần môi trường.",
+      "B": "Tranh chấp về xác định nguyên nhân gây ô nhiễm, suy thoái, sự cố môi trường.",
+      "C": "Tranh chấp về trách nhiệm xử lý, khắc phục hậu quả, bồi thường thiệt hại về môi trường.",
+      "D": "Tranh chấp về đặc quyền kinh tế."
+    },
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_440",
+    "question_type": "Tự luận",
+    "text": "lượng khí nhà kính của quốc gia, tổ chức, cá nhân được phép phát thải trong một khoảng thời gian xác định, được tính theo tấn khí carbon dioxide (CO2) hoặc tấn khí carbon dioxide (CO2) tương đương gọi là gì",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Bảo vệ môi trường",
+        "article_id": "3"
+      }
+    ],
+    "answer": "Hạn ngạch phát thải khí nhà kính"
+  },
+  {
+    "question_id": "train_alqac25_445",
+    "question_type": "Đúng/Sai",
+    "text": "Hợp tác quốc tế trong lĩnh vực trọng tài không nằm trong nội dung quản lý của nhà nước đối với trọng tài thương mại, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "15"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_450",
+    "question_type": "Đúng/Sai",
+    "text": "Trung tâm trọng tài có nghĩa vụ trả thù lao cùng các chi phí khác cho trọng tài viên, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "28"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_455",
+    "question_type": "Đúng/Sai",
+    "text": "Phí trọng tài bao gồm 6 loại chi phí nhỏ hơn được định nghĩa trong luật Trọng tài thương mại, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "34"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_460",
+    "question_type": "Trắc nghiệm",
+    "text": "Kể từ ngày nhận được đơn khởi kiện và yêu cầu chọn trọng tài viên do trung tâm trọng tài gửi đến, trong trường hợp các bên không có thỏa thuận khác hoặc quy tắc tố tụng của trung tâm trọng tài không quy định khác, bị đơn phải chọn trọng tài viên và báo lại cho trung tâm trọng tài biết hoặc đề nghị chủ tịch trung tâm trọng tài chỉ định trọng tài viên trong tối đa bao lâu?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "40"
+      }
+    ],
+    "choices": {
+      "A": "15 ngày",
+      "B": "30 ngày",
+      "C": "45 ngày",
+      "D": "60 ngày"
+    },
+    "answer": "B"
+  },
+  {
+    "question_id": "train_alqac25_465",
+    "question_type": "Trắc nghiệm",
+    "text": "Theo quy định của luật Trọng tài thương mại, phán quyết trọng tài phải có bao nhiêu nội dung chủ yếu?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "61"
+      }
+    ],
+    "choices": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "9"
+    },
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_470",
+    "question_type": "Tự luận",
+    "text": "Hồ sơ đăng ký tạm trú bao gồm những gì?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Cư trú",
+        "article_id": "28"
+      }
+    ],
+    "answer": "Tờ khai thay đổi thông tin cư trú; đối với người đăng ký tạm trú là người chưa thành niên thì trong tờ khai phải ghi rõ ý kiến đồng ý của cha, mẹ hoặc người giám hộ, trừ trường hợp đã có ý kiến đồng ý bằng văn bản; giấy tờ, tài liệu chứng minh chỗ ở hợp pháp."
+  },
+  {
+    "question_id": "train_alqac25_475",
+    "question_type": "Đúng/Sai",
+    "text": "Chính phủ quy định mọi trình tự, thủ tục áp dụng biện pháp bảo vệ an ninh mạng, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật An ninh mạng",
+        "article_id": "5"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_480",
+    "question_type": "Đúng/Sai",
+    "text": "Hệ thống thông tin quan trọng về an ninh quốc gia thường xuyên được kiểm tra về vấn đề an ninh mạng, cụ thể là mỗi tháng một lần, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật An ninh mạng",
+        "article_id": "13"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_485",
+    "question_type": "Đúng/Sai",
+    "text": "Khi tham gia trên không gian mạng, trẻ em có quyền được bảo vệ, tiếp cận thông tin, tham gia hoạt động xã hội, vui chơi, giải trí, giữ bí mật cá nhân, đời sống riêng tư và các quyền khác, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật An ninh mạng",
+        "article_id": "29"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_490",
+    "question_type": "Trắc nghiệm",
+    "text": "Nội dung hợp tác quốc tế về an ninh mạng không bao gồm điều nào sau đây?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật An ninh mạng",
+        "article_id": "7"
+      }
+    ],
+    "choices": {
+      "A": "Tổ chức hội nghị, hội thảo và diễn đàn quốc tế về an ninh mạng",
+      "B": "Tư vấn, đào tạo và phát triển nguồn nhân lực an ninh mạng",
+      "C": "Nghiên cứu, phân tích xu hướng an ninh mạng",
+      "D": "Đánh giá điều kiện an ninh mạng quốc tế"
+    },
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_495",
+    "question_type": "Trắc nghiệm",
+    "text": "Nội dung nào sau đây thuộc nội dung nghiên cứu, phát triển an ninh mạng?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật An ninh mạng",
+        "article_id": "27"
+      }
+    ],
+    "choices": {
+      "A": "Xây dựng hệ thống phần mềm, trang thiết bị bảo vệ an ninh mạng; xây dựng thao trường mạng, môi trường thử nghiệm an ninh mạng.",
+      "B": "Sáng kiến kỹ thuật nâng cao nhận thức, kỹ năng về sử dụng mạng.",
+      "C": "Sáng kiến kỹ thuật nâng cao nhận thức, kỹ năng về an ninh quốc tế.",
+      "D": "Nghiên cứu thực tiễn, phát triển lý luận an ninh."
+    },
+    "answer": "A"
+  },
+  {
+    "question_id": "train_alqac25_500",
+    "question_type": "Tự luận",
+    "text": "Theo Luật An ninh mạng, việc xử lý vi phạm pháp luật về an ninh mạng được quy định thế nào?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật An ninh mạng",
+        "article_id": "9"
+      }
+    ],
+    "answer": "Tùy theo tính chất, mức độ vi phạm mà người có hành vi vi phạm quy định về an ninh mạng sẽ bị xử lý kỷ luật, xử lý vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật."
+  },
+  {
+    "question_id": "train_alqac25_505",
+    "question_type": "Đúng/Sai",
+    "text": "Thu thập, lưu giữ, bảo tồn và khai thác nguồn gen giống cây trồng quý, hiếm, giống cây trồng đặc sản, giống cây trồng bản địa; xây dựng ngân hàng gen cây trồng là một trong những hoạt khoa học và công nghệ trong trồng trọt được Nhà nước đầu tư hoặc hỗ trợ đầu tư. Đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trồng trọt",
+        "article_id": "6"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_510",
+    "question_type": "Đúng/Sai",
+    "text": "Tổ chức, cá nhân nghiên cứu, chọn, tạo giống cây trồng có quyền hợp tác với tổ chức, cá nhân trong nước và nước ngoài để nghiên cứu, chọn, tạo giống cây trồng theo quy định của pháp luật. Đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trồng trọt",
+        "article_id": "30"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_515",
+    "question_type": "Trắc nghiệm",
+    "text": "Theo Luật Trồng trọt, chiến lược phát triển trồng trọt được xây dựng cho chu kỳ bao nhiêu lâu?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trồng trọt",
+        "article_id": "5"
+      }
+    ],
+    "choices": {
+      "A": "10 năm",
+      "B": "15 năm",
+      "C": "20 năm",
+      "D": "25 năm"
+    },
+    "answer": "A"
+  },
+  {
+    "question_id": "train_alqac25_520",
+    "question_type": "Trắc nghiệm",
+    "text": "Theo Luật Trồng trọt, cơ quan nào của Chính phủ làm nhiệm vụ xây dựng lộ trình và hướng dẫn cấp mã số vùng trồng trên phạm vi toàn quốc?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trồng trọt",
+        "article_id": "64"
+      }
+    ],
+    "choices": {
+      "A": "Bộ Kế hoạch và Đầu tư",
+      "B": "Bộ Nông nghiệp và Phát triển nông thôn",
+      "C": "Bộ Tài nguyên và Môi trường",
+      "D": "Bộ Công Thương"
+    },
+    "answer": "B"
+  },
+  {
+    "question_id": "train_alqac25_525",
+    "question_type": "Tự luận",
+    "text": "Theo Luật Trồng trọt, cây hằng năm được định nghĩa là loại cây được gieo trồng, cho thu hoạch và kết thúc chu kỳ sản xuất trong thời gian không quá bao lâu?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trồng trọt",
+        "article_id": "2"
+      }
+    ],
+    "answer": "01 năm"
+  },
+  {
+    "question_id": "train_alqac25_530",
+    "question_type": "Đúng/Sai",
+    "text": "Chồng có nghĩa vụ tôn trọng, giữ gìn và bảo vệ danh dự, nhân phẩm, uy tín cho vợ của mình, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "21"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_535",
+    "question_type": "Đúng/Sai",
+    "text": "Viên chức thuộc một đơn vị sự nghiệp công lập hiện tại không được tham gia hợp đồng vụ, việc với các đơn vị, cơ quan, tổ chức khác là đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Viên chức",
+        "article_id": "14"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_540",
+    "question_type": "Đúng/Sai",
+    "text": "Chủ sở hữu phim phải có nghĩa vụ mở mã khóa phim để đối chiếu, kiểm tra khi có yêu cầu của cơ quan nhà nước có thẩm quyền là đúng hay sai",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Điện ảnh",
+        "article_id": "35"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_545",
+    "question_type": "Đúng/Sai",
+    "text": "Các bên tranh chấp là cá nhân, cơ quan, tổ chức Việt Nam hoặc nước ngoài tham gia tố tụng trọng tài với tư cách nguyên đơn, bị đơn, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "3"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_550",
+    "question_type": "Đúng/Sai",
+    "text": "Viên chức có quyền được đào tạo, bồi dưỡng nâng cao trình độ chính trị, chuyên môn, nghiệp vụ là đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Viên chức",
+        "article_id": "11"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_555",
+    "question_type": "Đúng/Sai",
+    "text": "Trong quy phạm pháp luật, người thân thích được xác định là những cá nhân liên quan đến một nhân vật cụ thể thông qua quan hệ hôn nhân, nuôi dưỡng hoặc cùng có nguồn gốc dòng máu thuộc trực hệ, cũng như những người có họ thuộc phạm vi ba đời.",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "3"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_560",
+    "question_type": "Đúng/Sai",
+    "text": "Công an cấp xã không cần giúp Ủy ban nhân dân cùng cấp lập danh sách những người sử dụng trái phép chất ma túy tại địa phương, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Phòng, chống ma túy",
+        "article_id": "26"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_565",
+    "question_type": "Đúng/Sai",
+    "text": "Nơi cư trú của công dân không bao gồm nơi lưu trú, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Cư trú",
+        "article_id": "11"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_570",
+    "question_type": "Đúng/Sai",
+    "text": "Chung sống như vợ chồng là việc nam, nữ tổ chức cuộc sống chung và coi nhau là vợ chồng, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "3"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_575",
+    "question_type": "Đúng/Sai",
+    "text": "Tổ chức nước ngoài sử dụng dịch vụ sản xuất phim tại Việt Nam được ưu đãi về thuế theo quy định của pháp luật về thuế là đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Điện ảnh",
+        "article_id": "41"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_580",
+    "question_type": "Trắc nghiệm",
+    "text": "Khi không có quy định cụ thể và không có thỏa thuận giữa các bên, tập quán áp dụng trong hôn nhân và gia đình phải đáp ứng những điều sau, trừ điều nào?",
+    "choices": {
+      "A": "Không trái với nguyên tắc quy định tại Điều 2 của Luật Hôn nhân và gia đình.",
+      "B": "Không vi phạm các điều cấm của Luật Hôn nhân và gia đình.",
+      "C": "Tập quán phải phù hợp với bản sắc của mỗi dân tộc.",
+      "D": "Chính phủ không có quyền quy định chi tiết về tập quán trong trường hợp này."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "7"
+      }
+    ],
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_585",
+    "question_type": "Trắc nghiệm",
+    "text": "Công dân phải làm thủ tục gia hạn tạm trú bao nhiêu ngày trước ngày kết thúc thời hạn tạm trú đã đăng ký?",
+    "choices": {
+      "A": "15 ngày.",
+      "B": "14 ngày.",
+      "C": "10 ngày.",
+      "D": "7 ngày."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Cư trú",
+        "article_id": "28"
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "train_alqac25_590",
+    "question_type": "Trắc nghiệm",
+    "text": "Một phụ nữ có thể kết hôn khi nào?",
+    "choices": {
+      "A": "Khi có đủ tiền tổ chức đám cưới",
+      "B": "Từ 18 tuổi trở lên",
+      "C": "Khi bị mất năng lực hành vi dân sự",
+      "D": "Khi bố mẹ đồng ý"
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "8"
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "question_id": "train_alqac25_595",
+    "question_type": "Trắc nghiệm",
+    "text": "Nội dung nào sau đây KHÔNG phải là một nguyên tắc tranh chấp bằng Trọng tài?",
+    "choices": {
+      "A": "Trọng tài viên phải tôn trọng thoả thuận của các bên nếu thỏa thuận đó không vi phạm điều cấm và trái đạo đức xã hội.",
+      "B": "Các bên tranh chấp đều bình đẳng về quyền và nghĩa vụ. Hội đồng trọng tài có trách nhiệm tạo điều kiện để họ thực hiện các quyền và nghĩa vụ của mình.",
+      "C": "Tranh chấp được giải quyết bằng Trọng tài nếu các bên có thoả thuận trọng tài. Thỏa thuận trọng tài có thể được lập trước hoặc sau khi xảy ra tranh chấp.",
+      "D": "Giải quyết tranh chấp bằng Trọng tài được tiến hành không công khai, trừ trường hợp các bên có thỏa thuận khác."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "4"
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_600",
+    "question_type": "Trắc nghiệm",
+    "text": "Con ở độ tuổi nào được giao cho mẹ trực tiếp nuôi, trừ trường hợp người mẹ không đủ điều kiện để trực tiếp trông nom, chăm sóc, nuôi dưỡng, giáo dục con hoặc cha mẹ có thỏa thuận khác phù hợp với lợi ích của con",
+    "choices": {
+      "A": "Dưới 12 tháng tuổi",
+      "B": " Dưới 18 tháng tuổi",
+      "C": " Dưới 24 tháng tuổi",
+      "D": "Dưới 36 tháng tuổi"
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "81"
+      }
+    ],
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_605",
+    "question_type": "Trắc nghiệm",
+    "text": "Các hình thức đào tạo và bồi dưỡng viên chức gồm các hình thức nào?",
+    "choices": {
+      "A": "Đào tạo, bồi dưỡng theo tiêu chuẩn chức vụ quản lý",
+      "B": "Bồi dưỡng theo tiêu chuẩn chức danh nghề nghiệp",
+      "C": "Bồi dưỡng nhằm bổ sung, cập nhật kiến thức, kỹ năng phục vụ hoạt động nghề nghiệp",
+      "D": "Cả 3 đáp án A,B,C đều đúng"
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Viên chức",
+        "article_id": "33"
+      }
+    ],
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_610",
+    "question_type": "Trắc nghiệm",
+    "text": "Thành viên hộ gia đình được tách hộ để đăng ký thường trú tại cùng một chỗ ở hợp pháp khi đáp ứng các điều kiện nào sau đây?",
+    "choices": {
+      "A": "Có năng lực hành vi dân sự đầy đủ; trường hợp có nhiều thành viên cùng đăng ký tách hộ để lập thành một hộ gia đình mới thì trong số các thành viên đó có ít nhất một người có năng lực hành vi dân sự đầy đủ.",
+      "B": "Được chủ hộ, chủ sở hữu chỗ ở hợp pháp đồng ý, trừ trường hợp thành viên hộ gia đình đăng ký tách hộ là vợ, chồng đã ly hôn mà vẫn được cùng sử dụng chỗ ở hợp pháp đó.",
+      "C": "Nơi thường trú của hộ gia đình không thuộc trường hợp quy định tại Điều 23 của Luật cư trú về địa điểm đăng ký thường trú mới.",
+      "D": "Cả 3 đáp án A, B, C."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Cư trú",
+        "article_id": "25"
+      }
+    ],
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_615",
+    "question_type": "Trắc nghiệm",
+    "text": "Trong những điều dưới đây, đâu không phải là một điều kiện kinh doanh dịch vụ lưu trú du lịch?",
+    "choices": {
+      "A": "Có đăng ký kinh doanh theo quy định của pháp luật.",
+      "B": "Đáp ứng điều kiện về an ninh, trật tự, an toàn về phòng cháy và chữa cháy, bảo vệ môi trường, an toàn thực phẩm theo quy định của pháp luật.",
+      "C": "Chưa đăng ký kinh doanh theo quy định của pháp luật.",
+      "D": "Đáp ứng điều kiện tối thiểu về cơ sở vật chất kỹ thuật và dịch vụ phục vụ khách du lịch."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Du lịch",
+        "article_id": "49"
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_620",
+    "question_type": "Trắc nghiệm",
+    "text": "Nhà nước không có quyền thi hành điều nào dưới đây trong việc quản lý Trọng tài?",
+    "choices": {
+      "A": "Cấp Giấy phép thành lập của Chi nhánh, văn phòng đại diện của tổ thức trọng tài nước ngoài trong khu vực Đông Nam Á",
+      "B": "Thu hồi Giấy đăng ký hoạt động của Trung tâm trọng tài.",
+      "C": "Công bố danh sách trọng tài viên của các tổ chức hoạt động tại Việt Nam",
+      "D": "Kiểm tra, thanh tra và xử lý vi phạm pháp luật về Trọng tài."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Trọng tài thương mại",
+        "article_id": "15"
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "train_alqac25_625",
+    "question_type": "Trắc nghiệm",
+    "text": "Xét nghiệm chất ma túy trong cơ thể là việc thực hiện các kỹ thuật chuyên môn nhằm xác định chất ma túy trong cơ thể thông qua các mẫu nào sau đây?",
+    "choices": {
+      "A": "Mẫu nước tiểu",
+      "B": "Mẫu máu",
+      "C": "Các mẫu vật khác của cơ thể người.",
+      "D": "Cả A, B, C đều đúng"
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Phòng, chống ma túy",
+        "article_id": "2"
+      }
+    ],
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_630",
+    "question_type": "Đúng/Sai",
+    "text": "Người đủ 16 tuổi đang cai nghiện ma túy bắt buộc mà bị phát hiện thực hiện hành vi phạm tội trước hoặc trong thời gian chấp hành quyết định cai nghiện ma túy bắt buộc và bị Tòa án xử phạt tù nhưng không được hưởng án treo thì không được miễn chấp hành thời gian còn lại trong quyết định đưa vào cơ sở cai nghiện bắt buộc, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Phòng, chống ma túy",
+        "article_id": "39"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_635",
+    "question_type": "Đúng/Sai",
+    "text": "Việc thống nhất quản lý nhà nước về phòng, chống ma túy thuộc trách nhiệm quản lý trực tiếp của Quốc hội, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Phòng, chống ma túy",
+        "article_id": "45"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_640",
+    "question_type": "Đúng/Sai",
+    "text": "Khoảng thời gian xảy ra trở ngại khách quan làm cho chủ thể có quyền khởi kiện không thể khởi kiện vụ án dân sự trong phạm vi thời hiệu theo quy định của pháp luật thì không tính vào thời hiệu khởi kiện, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "156"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_645",
+    "question_type": "Đúng/Sai",
+    "text": "Thẩm phán không có quyền quyết định việc áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "38"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_650",
+    "question_type": "Đúng/Sai",
+    "text": "Ông A làm mất hộ khẩu vào tháng 8 năm 2022, trong thời hạn sổ hộ khẩu vẫn được sử dụng, thì vẫn được cấp lại sổ hộ khẩu, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Cư trú",
+        "article_id": "38"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_655",
+    "question_type": "Đúng/Sai",
+    "text": "Trồng cây có chứa chất gây nghiện được quy định trong danh mục chất ma túy do Chính phủ ban hành là một trong những hành vi bị nghiêm cấm, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Phòng, chống ma túy",
+        "article_id": "5"
+      },
+      {
+        "law_id": "Luật Phòng, chống ma túy",
+        "article_id": "2"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_660",
+    "question_type": "Đúng/Sai",
+    "text": "Người đã hoàn thành cai nghiện ma túy tự nguyện đã chấp hành xong quyết định đưa vào cơ sở cai nghiện không chịu sự theo dõi hành vi sử dụng trái phép chất ma túy trong thời hạn 12 tháng kể từ ngày hoàn thành việc cai nghiện, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Phòng, chống ma túy",
+        "article_id": "40"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_665",
+    "question_type": "Đúng/Sai",
+    "text": "Doanh nghiệp, tổ chức bắt buộc phải ưu tiên tuyển dụng thanh niên là người dân tộc thiểu số, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Thanh niên",
+        "article_id": "25"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_670",
+    "question_type": "Đúng/Sai",
+    "text": "Giấy phép phân loại phim do cơ quan nhà nước có thẩm quyền cấp theo quy định của pháp luật điện ảnh có giá trị trong toàn quốc, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Điện ảnh",
+        "article_id": "27"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_675",
+    "question_type": "Đúng/Sai",
+    "text": "Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch có thẩm quyền quy định tiêu chí phân loại phim áp dụng chung cho các hình thức phổ biến phim, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Điện ảnh",
+        "article_id": "32"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_680",
+    "question_type": "Đúng/Sai",
+    "text": "Một người có thể được người có quyền theo quy định của pháp luật yêu cầu Tòa án ra quyết định tuyên bố là đã chết khi người đó biệt tích trong chiến tranh sau 05 năm, kể từ ngày chiến tranh kết thúc mà vẫn không có tin tức xác thực là còn sống, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Bộ luật dân sự",
+        "article_id": "71"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_685",
+    "question_type": "Đúng/Sai",
+    "text": "Quốc hội có thể bãi nhiệm đại biểu Quốc hội khi đại biểu đó không còn xứng đáng với sự tín nhiệm của nhân dân. Đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Hiến pháp",
+        "article_id": "7"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_690",
+    "question_type": "Đúng/Sai",
+    "text": "Người tố cáo có quyền yêu cầu được giữ bí mật địa chỉ của mình",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tố tụng hành chính",
+        "article_id": "338"
+      }
+    ],
+    "answer": "Đúng"
+  },
+  {
+    "question_id": "train_alqac25_695",
+    "question_type": "Đúng/Sai",
+    "text": "Học sinh được phép gian lận trong học tập và thi cử, đồng thời có quyền được hút thuốc, uống rượu bia, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Giáo dục",
+        "article_id": "22"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_700",
+    "question_type": "Đúng/Sai",
+    "text": "Nguyễn Văn A sinh ngày 03/10/2003 thì ngày 02/10/2023 A đủ tuổi kết hôn, đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Luật Hôn nhân và gia đình",
+        "article_id": "8"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_705",
+    "question_type": "Đúng/Sai",
+    "text": "Anh C là công dân Việt Nam. Anh C chỉ cần thực hiện nghĩa vụ quân sự mà không cần thực hiện các nhiệm vụ quốc phòng và an ninh khác. Đúng hay sai?",
+    "relevant_articles": [
+      {
+        "law_id": "Hiến pháp",
+        "article_id": "45"
+      },
+      {
+        "law_id": "Hiến pháp",
+        "article_id": "64"
+      }
+    ],
+    "answer": "Sai"
+  },
+  {
+    "question_id": "train_alqac25_710",
+    "question_type": "Trắc nghiệm",
+    "text": "Trang thông tin điện tử, cổng thông tin điện tử hoặc chuyên trang trên mạng xã hội của cơ quan, tổ chức, cá nhân không được cung cấp, đăng tải, truyền đưa thông tin có nội dung nào dưới đây?",
+    "choices": {
+      "A": "Thông tin xúc phạm nghiêm trọng danh dự, uy tín, nhân phẩm của người khác",
+      "B": "Thông tin bịa đặt, sai sự thật về sản phẩm, hàng hóa, tiền, trái phiếu, tín phiếu, công trái, séc và các loại giấy tờ có giá khác",
+      "C": "Thông tin tuyên truyền xuyên tạc, phỉ báng chính quyền nhân dân",
+      "D": "Cả 3 đáp  án A, B, C"
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật An ninh mạng",
+        "article_id": "26"
+      },
+      {
+        "law_id": "Luật An ninh mạng",
+        "article_id": "16"
+      }
+    ],
+    "answer": "D"
+  },
+  {
+    "question_id": "train_alqac25_715",
+    "question_type": "Trắc nghiệm",
+    "text": "Theo nguyên tắc bảo đảm quyền tiếp cận thông tin, thông tin phải được cung cấp như thế nào?",
+    "choices": {
+      "A": "Không chính xác và trễ hẹn.",
+      "B": "Không đầy đủ và minh bạch.",
+      "C": "Chính xác và thuận lợi.",
+      "D": "Đầy đủ và không kịp thời."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "3"
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "question_id": "train_alqac25_720",
+    "question_type": "Trắc nghiệm",
+    "text": "Điều nào sau đây không phải nghĩa vụ hiến định của công dân Việt Nam?",
+    "choices": {
+      "A": "Bảo vệ chủ quyền lãnh thổ của quốc gia khác.",
+      "B": "Thực hiện nghĩa vụ quân sự cũng như tham gia xây dựng nền quốc phòng toàn dân.",
+      "C": "Bảo vệ Tổ quốc.",
+      "D": "Trung thành với Tổ quốc."
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Hiến pháp",
+        "article_id": "44"
+      },
+      {
+        "law_id": "Hiến pháp",
+        "article_id": "45"
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "train_alqac25_725",
+    "question_type": "Trắc nghiệm",
+    "text": "Nguyên tắc bảo đảm quyền tiếp cận thông tin theo quy định của Luật Tiếp cận thông tin bao gồm mấy nguyên tắc?",
+    "choices": {
+      "A": "1",
+      "B": "3",
+      "C": "6",
+      "D": "9"
+    },
+    "relevant_articles": [
+      {
+        "law_id": "Luật Tiếp cận thông tin",
+        "article_id": "3"
+      }
+    ],
+    "answer": "A"
+  }
+]

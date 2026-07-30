@@ -1,0 +1,10 @@
+Tokenizer: không / underthesea
+Chunking: chỉ có 1 loại
+Embedding: openai vector index/ e5 vector index / sbert vector index
+Indexing: vector / tree index / keyword table index (LlamaIndex) 
+Retrieval: ???
+Reranker: BGE / lamdamart
+Answer: GPT
+
+
+
